@@ -1,0 +1,253 @@
+% EB-1A petition letter, a template from frontierresearch.co/eb1a-niw-citations/petition-template.
+% The marked brackets are yours to fill in. Put each part in your own words: a letter that reads
+% like someone else's loses weight. General information, not legal advice.
+%
+% Compiles with pdfLaTeX, XeLaTeX or LuaLaTeX (Overleaf's default is fine).
+% If a title holds a character pdfLaTeX does not know, choose XeLaTeX.
+\documentclass[12pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{mathptmx}
+  \usepackage{textcomp}
+\else
+  \usepackage{fontspec}
+  \defaultfontfeatures{Ligatures=TeX}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\fi
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{fancyhdr}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.25}
+\setcounter{secnumdepth}{0}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\footnotesize Form I-140 petition letter, page \thepage}
+
+% Every \\fillin{...} is yours to complete, and prints in red until you replace it.
+\newcommand{\fillin}[1]{\leavevmode{\color{red!75!black}[#1]}}
+
+\begin{document}
+
+% ============================================================================
+% Who it is to and what it asks. In a self-petition you are both the petitioner and the
+% beneficiary. Filing addresses and fees change, so take both from uscis.gov on the day you file.
+
+\fillin{Date}
+
+U.S. Citizenship and Immigration Services \\
+\fillin{Filing address for Form I-140, from uscis.gov}
+
+\noindent\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{0.27\textwidth}Y@{}}
+Re: & Form I-140, Immigrant Petition for Alien Workers \\[2pt]
+Petitioner and beneficiary: & \fillin{Your name, as in your passport} \\[2pt]
+Classification: & Individual of extraordinary ability in the sciences, INA \S~203(b)(1)(A), 8 U.S.C. \S~1153(b)(1)(A), 8 C.F.R. \S~204.5(h) \\[2pt]
+Field: & \fillin{Your subfield} \\[2pt]
+\end{tabularx}\par\medskip
+
+% ============================================================================
+% The case in one page. Claim only what you can document. In 2026 the appeals office decided 98
+% EB-1A cases of researchers and clinicians. Where it settled the point, scholarly articles stood
+% in 75 of 80, judging in 70 of 82, and original contributions in 9 of 67. Reviewing and
+% publishing usually stand, so the case turns on the third.
+
+Dear Officer:
+
+I am \fillin{your name}, \fillin{job title} at \fillin{institution}. I ask to be classified as an individual of extraordinary ability in the sciences. My field is \fillin{your subfield}. I work on \fillin{your topic, in one sentence a non-specialist can follow}.
+
+The regulation asks for a major, internationally recognized award or for evidence under at least three of ten criteria, 8 C.F.R. \S~204.5(h)(3). I submit evidence under \fillin{three}: judging the work of others (iv), original contributions of major significance (v) and scholarly articles (vi)\fillin{, and a further criterion}. Part 1 sets it out. Part 2 shows why the record as a whole places me among the small percentage at the very top of my field. Part 3 describes the work I will continue in the United States.
+
+% ============================================================================
+% Judging the work of others. The Policy Manual: “The petitioner must show that the person has not
+% only been invited to judge the work of others, but also that the person actually participated in
+% the judging of the work of others in the same or allied field of specialization.” Put editorial
+% and panel work first: at the last step the office has asked for reviewing that sets a person
+% apart.
+
+\section*{Part 1. The evidence under the criteria}
+
+\subsection*{Judging the work of others, 8 C.F.R. \S~204.5(h)(3)(iv)}
+
+The regulation asks for ``participation, either individually or on a panel, as a judge of the work of others in the same or an allied field''. I completed the reviews below. Each is confirmed in Exhibit~1.
+
+\noindent\begin{tabularx}{\textwidth}{|Y|>{\raggedright\arraybackslash}p{0.20\textwidth}|>{\raggedright\arraybackslash}p{0.20\textwidth}|}
+\hline
+\textbf{Journal, conference or panel} & \textbf{Reviews completed} & \textbf{Years} \\ \hline
+\fillin{name} & \fillin{number} & \fillin{years} \\ \hline
+\fillin{name} & \fillin{number} & \fillin{years} \\ \hline
+\fillin{name} & \fillin{number} & \fillin{years} \\ \hline
+\fillin{name} & \fillin{number} & \fillin{years} \\ \hline
+\end{tabularx}\par\medskip
+
+% ============================================================================
+% Original contributions. This is where research petitions fail. The office looks for the finding,
+% and then for what others did with it. Citations alone rarely carry it: “Other researchers have
+% clearly found the Petitioner's work relevant to their own, but relevance is not necessarily
+% major significance in the field” (decision of July 16, 2026). One contribution shown this way is
+% worth more than five named.
+
+\subsection*{Original contributions of major significance, 8 C.F.R. \S~204.5(h)(3)(v)}
+
+The regulation asks for ``original scientific, scholarly, artistic, athletic, or business-related contributions of major significance in the field''. I rely on \fillin{two} contributions.
+
+\subsection*{Contribution 1: \fillin{the finding, in one line a non-specialist can follow}}
+
+Before this work, \fillin{what the field could not do or did not know}. In \fillin{title, journal, year}, I showed that \fillin{what you found} by \fillin{how}. My own part was \fillin{what you did yourself}, as \fillin{a co-author, title} confirms (Exhibit~2).
+
+The paper has been cited \fillin{number} times in \fillin{database}. Of the papers that cite it, \fillin{number} have no author who is me or a co-author of mine (Exhibit~3).
+
+Others in the field have built on it. \fillin{First group or company}, with whom I have never worked, used it to \fillin{what for}. They write: ``\fillin{their sentence, word for word}'' (\fillin{authors, journal, year}, Exhibit~4, page \fillin{number}). \fillin{Second group or company} used it to \fillin{what for} (Exhibit~4, page \fillin{number}). \fillin{A guideline, standard, product or review} adopted it in \fillin{year} (Exhibit~4, page \fillin{number}).
+
+\fillin{Name}, \fillin{title} at \fillin{institution}, who has never published with me, explains what this changed in the field: ``\fillin{one specific sentence from the letter}'' (Exhibit~2).
+
+\subsection*{Contribution 2: \fillin{the finding, in one line a non-specialist can follow}}
+
+Before this work, \fillin{what the field could not do or did not know}. In \fillin{title, journal, year}, I showed that \fillin{what you found} by \fillin{how}. My own part was \fillin{what you did yourself}, as \fillin{a co-author, title} confirms (Exhibit~2).
+
+The paper has been cited \fillin{number} times in \fillin{database}. Of the papers that cite it, \fillin{number} have no author who is me or a co-author of mine (Exhibit~3).
+
+Others in the field have built on it. \fillin{First group or company}, with whom I have never worked, used it to \fillin{what for}. They write: ``\fillin{their sentence, word for word}'' (\fillin{authors, journal, year}, Exhibit~4, page \fillin{number}). \fillin{Second group or company} used it to \fillin{what for} (Exhibit~4, page \fillin{number}). \fillin{A guideline, standard, product or review} adopted it in \fillin{year} (Exhibit~4, page \fillin{number}).
+
+\fillin{Name}, \fillin{title} at \fillin{institution}, who has never published with me, explains what this changed in the field: ``\fillin{one specific sentence from the letter}'' (Exhibit~2).
+
+% ============================================================================
+% Who cites the work. Name the database and the day, and set your own and your co-authors'
+% citations apart before the officer does. The Policy Manual: “When relying on any of these tools,
+% a petitioner should explain its methodology and significance with supporting documentation
+% because the sources for the data and the duration of time involved in the calculation can impact
+% the actual h-index value.”
+
+\subsection*{Who cites my work}
+
+As of \fillin{date}, \fillin{database} lists \fillin{number} papers that cite my work. I am an author of \fillin{number} of them, and a co-author of mine is an author of \fillin{number}. The remaining \fillin{number} are independent: none of their authors is me or a co-author on my papers. They are listed with their authors, institutions and DOIs in Exhibit~3.
+
+% ============================================================================
+% Scholarly articles. Publishing meets this criterion by itself, “regardless of the caliber”, says
+% the Policy Manual. Keep it short here. What the papers achieved belongs in Part 2.
+
+\subsection*{Scholarly articles, 8 C.F.R. \S~204.5(h)(3)(vi)}
+
+The regulation asks for ``authorship of scholarly articles in the field, in professional or major trade publications or other major media''. I am an author of \fillin{number} published papers. The most cited are below, and the full list is in Exhibit~5.
+
+\noindent\begin{tabularx}{\textwidth}{|Y|>{\raggedright\arraybackslash}p{0.20\textwidth}|>{\raggedright\arraybackslash}p{0.20\textwidth}|}
+\hline
+\textbf{Paper} & \textbf{Published in} & \textbf{Times cited} \\ \hline
+\fillin{title} & \fillin{journal, year} & \fillin{number} \\ \hline
+\fillin{title} & \fillin{journal, year} & \fillin{number} \\ \hline
+\fillin{title} & \fillin{journal, year} & \fillin{number} \\ \hline
+\fillin{title} & \fillin{journal, year} & \fillin{number} \\ \hline
+\end{tabularx}\par\medskip
+
+% ============================================================================
+% Another criterion, if you have one. Delete what you do not claim. In the same research cases a
+% leading or critical role stood in 17 of 41, press about the person in 12 of 34, high salary in 6
+% of 16, awards in 1 of 22 and memberships in none of 29.
+
+\subsection*{\fillin{Leading or critical role, 8 C.F.R. \S~204.5(h)(3)(viii)}}
+
+\fillin{I led, or was essential to, (project) at (organization), which has a distinguished reputation, as (evidence) shows. Without my part, (what would not have happened), as (name, title) explains} (Exhibit~6).
+
+\subsection*{\fillin{Published material about me, 8 C.F.R. \S~204.5(h)(3)(iii)}}
+
+\fillin{``(Title)'' by (author), (publication), (date), reports on my work on (topic). Its readership is (figure and source)} (Exhibit~6).
+
+\subsection*{\fillin{High salary, 8 C.F.R. \S~204.5(h)(3)(ix)}}
+
+\fillin{In (year) I was paid (amount). The 90th percentile for (occupation) in (area) that year was (amount), according to (wage survey)} (Exhibit~6).
+
+% ============================================================================
+% The record as a whole. Meeting three criteria is not the end. Of the 114 EB-1A appeals of 2026
+% dismissed although three or more criteria stood, 112 were lost at this step. One reason given:
+% “He also has not established that he has a high number of citations relative to others in his
+% field.” (January 8, 2026). So compare, with the same field and the same years.
+
+\section*{Part 2. The record as a whole}
+
+Extraordinary ability means ``a level of expertise indicating that the individual is one of that small percentage who have risen to the very top of the field of endeavor'', 8 C.F.R. \S~204.5(h)(2). The petition must also show sustained national or international acclaim. The record shows both.
+
+\subsection*{Compared with my field}
+
+I compared my record with that of \fillin{number} researchers in \fillin{your subfield} who have published about as many papers. My h-index of \fillin{number} ranks at the \fillin{number} percentile, and my \fillin{number} citations at the \fillin{number} percentile. The source, the date and the method are in Exhibit~7.
+
+\subsection*{Sustained over time}
+
+My work has been cited year after year, as \fillin{database} records it:
+
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{0.30\textwidth}|Y|}
+\hline
+\textbf{Year} & \textbf{Times my work was cited} \\ \hline
+\fillin{year} & \fillin{number} \\ \hline
+\fillin{year} & \fillin{number} \\ \hline
+\fillin{year} & \fillin{number} \\ \hline
+\fillin{year} & \fillin{number} \\ \hline
+\fillin{year} & \fillin{number} \\ \hline
+\end{tabularx}\par\medskip
+
+\subsection*{Recognized beyond the people I know}
+
+\fillin{Independent researchers in (countries) use the work, as Part 1 shows. I was invited to speak at (meeting, year). (Funder) awarded (grant, year) after competitive review. (Body) adopted the work in (guideline, standard or product)} (Exhibit~4, Exhibit~2).
+
+% ============================================================================
+% The work you will continue. No job offer is needed. The regulation itself accepts a signed
+% statement of your plans, and a petition with no clear evidence of them is incomplete.
+
+\section*{Part 3. The work I will continue in the United States}
+
+No job offer is required, but the petition must include ``clear evidence that the alien is coming to the United States to continue work in the area of expertise'', 8 C.F.R. \S~204.5(h)(5). I will \fillin{the questions you will work on, where, with whom, and funded by what}. My \fillin{offer letter, contract or signed statement of plans} is Exhibit~8.
+
+My work will substantially benefit the United States: \fillin{who will use it, and for what}.
+
+% ============================================================================
+% Close and sign. The standard of proof is “more likely than not”. Sign by hand: a petition
+% without a valid signature is rejected.
+
+\section*{Conclusion}
+
+The evidence shows by a preponderance, the standard in Matter of Chawathe, 25 I\&N Dec. 369 (AAO 2010), that I meet the requirements for this classification. I respectfully ask that the petition be approved.
+
+Sincerely, \\
+ \\
+\fillin{Your signature, by hand}
+
+\fillin{Your name} \\
+\fillin{Address} \\
+\fillin{Email and phone}
+
+% ============================================================================
+% Number the exhibits in the order the letter first names them, and put a divider before each. The
+% officer should be able to go from any sentence to its page.
+% The citation report is the one made at frontierresearch.co/check/citations.
+
+\clearpage
+\section*{List of exhibits}
+
+% 1: Your reviewer account at each journal, or an email from its editor.
+% 2: Each writer, on their letterhead, with a CV.
+% 3: Exhibits B, C and H of the citation report.
+% 4: Exhibit L of the citation report quotes the sentences it can read. Print the page of each
+% paper you rely on.
+% 5: Your own copies.
+% 6: Only if you claim one.
+% 7: Exhibits G, I and M of the citation report.
+% 8: Your employer, or you.
+\noindent\begin{tabularx}{\textwidth}{|p{0.12\textwidth}|Y|}
+\hline
+\textbf{Exhibit} & \textbf{Document} \\ \hline
+1 & Confirmations of completed peer reviews and editorial or panel work \\ \hline
+2 & Letters from experts in the field, with their CVs \\ \hline
+3 & The independent citing papers, with authors, institutions and DOIs, and the citing papers set apart \\ \hline
+4 & Pages of independent papers and other documents that use the work, with the passage marked \\ \hline
+5 & First pages of the papers named in this letter, and the full list of publications \\ \hline
+6 & Evidence for any further criterion \\ \hline
+7 & The record compared with its field, with source, date and method \\ \hline
+8 & Offer letter, contract or signed statement of plans, and curriculum vitae \\ \hline
+\end{tabularx}
+
+\end{document}

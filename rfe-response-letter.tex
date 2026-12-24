@@ -1,0 +1,172 @@
+% Answer to a request for evidence, a template from
+% frontierresearch.co/eb1a-niw-citations/petition-template/rfe-response. The marked brackets are
+% yours to fill in. Put each part in your own words: a letter that reads like someone else's loses
+% weight. General information, not legal advice.
+%
+% Compiles with pdfLaTeX, XeLaTeX or LuaLaTeX (Overleaf's default is fine).
+% If a title holds a character pdfLaTeX does not know, choose XeLaTeX.
+\documentclass[12pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{mathptmx}
+  \usepackage{textcomp}
+\else
+  \usepackage{fontspec}
+  \defaultfontfeatures{Ligatures=TeX}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\fi
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{fancyhdr}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.25}
+\setcounter{secnumdepth}{0}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\footnotesize response to request for evidence, page \thepage}
+
+% Every \\fillin{...} is yours to complete, and prints in red until you replace it.
+\newcommand{\fillin}[1]{\leavevmode{\color{red!75!black}[#1]}}
+
+\begin{document}
+
+% ============================================================================
+% On top of everything: the request itself. The Policy Manual: “benefit requestors must submit all
+% requested materials together at one time, along with the original RFE or NOID. USCIS treats any
+% partial submission in response to an RFE or NOID as a request for a final decision on the
+% record.” The original request goes on top of the file. Count the deadline from the date on the
+% request, not from the day it reached you.
+
+\fillin{Date}
+
+U.S. Citizenship and Immigration Services \\
+\fillin{The address printed on the request}
+
+\noindent\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{0.27\textwidth}Y@{}}
+Re: & Response to Request for Evidence dated \fillin{date}, due \fillin{date} \\[2pt]
+Receipt number: & \fillin{Receipt number, as printed on the request} \\[2pt]
+Petitioner and beneficiary: & \fillin{Name, as on the petition} \\[2pt]
+Petition: & Form I-140, filed \fillin{filing date}, \fillin{EB-1A or EB-2 with a national interest waiver} \\[2pt]
+\end{tabularx}\par\medskip
+
+% ============================================================================
+% What was asked, and where it is answered. Copy the officer's own sentences. An answer to a
+% question that was not asked leaves the real one open, and this is the only answer you send.
+
+Dear Officer:
+
+I answer the request of \fillin{date}. Everything it asks for is in this one response, with the original request on top, as 8 C.F.R. \S~103.2(b)(11) requires. The table shows where each point is answered.
+
+\noindent\begin{tabularx}{\textwidth}{|Y|>{\raggedright\arraybackslash}p{0.20\textwidth}|>{\raggedright\arraybackslash}p{0.20\textwidth}|}
+\hline
+\textbf{The request says} & \textbf{Answered in} & \textbf{Exhibits} \\ \hline
+``\fillin{the officer's sentence, word for word}'' (page \fillin{number}) & Point 1 & \fillin{numbers} \\ \hline
+``\fillin{the officer's sentence, word for word}'' (page \fillin{number}) & Point 2 & \fillin{numbers} \\ \hline
+``\fillin{the officer's sentence, word for word}'' (page \fillin{number}) & Point 3 & \fillin{numbers} \\ \hline
+``\fillin{the officer's sentence, word for word}'' (page \fillin{number}) & Point 4 & \fillin{numbers} \\ \hline
+\end{tabularx}\par\medskip
+
+% ============================================================================
+% Citations, as of the filing date. Today's total is the wrong figure. Of the 997 decisions of
+% 2026, at least 75 turned down evidence that came after filing, 11 of them over citations. Give
+% the count for the day you filed, and keep the later ones apart.
+
+\section*{Point 1. \fillin{What the request asks about citations}}
+
+``An applicant or petitioner must establish that he or she is eligible for the requested benefit at the time of filing'', 8 C.F.R. \S~103.2(b)(1). So the figures here are those of \fillin{filing date}, the day I filed. By that day \fillin{number on that day} independent papers had cited my work. Independent means that none of their authors is me or a co-author on my papers. They are listed with their publication dates in Exhibit~1.
+
+Since then, \fillin{number since that day} more independent papers have cited the work. I list them separately and do not rely on them for eligibility at filing. \fillin{They continue the use shown before I filed: (example)}.
+
+% ============================================================================
+% What others did with the work. When a request says that citations do not show major
+% significance, a longer list does not answer it. Three papers that used the work, each with the
+% page marked, do.
+
+\section*{Point 2. \fillin{What the request asks about the contribution}}
+
+The request asks how \fillin{title, journal, year} influenced the field. Before it, \fillin{what the field could not do}. I showed that \fillin{what you found}. These independent papers, all published before I filed, used it:
+
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{0.20\textwidth}|Y|>{\raggedright\arraybackslash}p{0.20\textwidth}|}
+\hline
+\textbf{Independent paper} & \textbf{What it took from the work} & \textbf{Page} \\ \hline
+\fillin{authors, journal, date} & ``\fillin{their sentence, word for word}'' & \fillin{number} \\ \hline
+\fillin{authors, journal, date} & ``\fillin{their sentence, word for word}'' & \fillin{number} \\ \hline
+\fillin{authors, journal, date} & ``\fillin{their sentence, word for word}'' & \fillin{number} \\ \hline
+\end{tabularx}\par\medskip
+
+The pages are in Exhibit~2, with the passages marked.
+
+% ============================================================================
+% Compared with the field. The Policy Manual asks for citations “high relative to others in the
+% field”, and the petitioner supplies the comparison. Use your own subfield and the years up to
+% filing. In a decision of April 15, 2026 a comparison with a broader field and an earlier year
+% was set aside.
+
+\section*{Point 3. \fillin{What the request asks about standing in the field}}
+
+I compared my record with that of \fillin{number} researchers in \fillin{your subfield} who have published about as many papers. On the day I filed, my h-index of \fillin{number} ranked at the \fillin{number} percentile, and my \fillin{number} citations at the \fillin{number} percentile. The source, the date and the method are in Exhibit~3.
+
+% ============================================================================
+% New letters about earlier facts. A letter written now can explain what was already true when you
+% filed. It cannot add an achievement that came later.
+
+\section*{Point 4. \fillin{What the request asks about the letters}}
+
+I add letters from \fillin{names, titles, institutions}. None of them has published with me. Each describes what \fillin{the group or company} did with the work before \fillin{filing date}, and points to the document that shows it (Exhibit~4).
+
+% ============================================================================
+% What you cannot supply. Say so, and say what you send in its place. A point passed over in
+% silence reads as one you could not answer.
+
+\fillin{The request also asks for (document). I do not have it because (reason). In its place I submit (what), which shows (the same fact)} (Exhibit~5).
+
+% ============================================================================
+% Close and sign. Send it so that it arrives before the deadline, by a service that records
+% delivery, and keep a full copy.
+
+\section*{Conclusion}
+
+With the evidence already filed, this response shows by a preponderance that I was eligible on \fillin{filing date} and remain so. I respectfully ask that the petition be approved.
+
+Sincerely, \\
+ \\
+\fillin{Your signature, by hand}
+
+\fillin{Your name} \\
+\fillin{Address} \\
+\fillin{Email and phone}
+
+% ============================================================================
+% Number the exhibits in the order the letter first names them, and put a divider before each. The
+% officer should be able to go from any sentence to its page.
+% The citation report is the one made at frontierresearch.co/check/citations.
+
+\clearpage
+\section*{List of exhibits}
+
+% 1: Exhibit A of the citation report states the count on your filing date, B lists the papers
+% with their dates.
+% 2: Exhibit L of the citation report quotes the sentences it can read. Print the page of each
+% paper you rely on.
+% 3: Exhibits G, I and M of the citation report, as of the day it is made. State the filing-date
+% count beside them.
+% 4: Each writer, on their letterhead, with a CV.
+% 5: Only if the request asks for one.
+\noindent\begin{tabularx}{\textwidth}{|p{0.12\textwidth}|Y|}
+\hline
+\textbf{Exhibit} & \textbf{Document} \\ \hline
+1 & Independent citing papers published by the filing date, with authors, institutions and DOIs \\ \hline
+2 & Pages of independent papers and other documents that use the work, with the passage marked \\ \hline
+3 & The record compared with its field, with source, date and method \\ \hline
+4 & New letters, with their writers' CVs \\ \hline
+5 & Anything sent in place of a document you do not have \\ \hline
+\end{tabularx}
+
+\end{document}

@@ -1,0 +1,185 @@
+% EB-2 NIW petition letter, a template from
+% frontierresearch.co/eb1a-niw-citations/petition-template/niw. The marked brackets are yours to
+% fill in. Put each part in your own words: a letter that reads like someone else's loses weight.
+% General information, not legal advice.
+%
+% Compiles with pdfLaTeX, XeLaTeX or LuaLaTeX (Overleaf's default is fine).
+% If a title holds a character pdfLaTeX does not know, choose XeLaTeX.
+\documentclass[12pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{mathptmx}
+  \usepackage{textcomp}
+\else
+  \usepackage{fontspec}
+  \defaultfontfeatures{Ligatures=TeX}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\fi
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{fancyhdr}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.25}
+\setcounter{secnumdepth}{0}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\footnotesize Form I-140 petition letter, page \thepage}
+
+% Every \\fillin{...} is yours to complete, and prints in red until you replace it.
+\newcommand{\fillin}[1]{\leavevmode{\color{red!75!black}[#1]}}
+
+\begin{document}
+
+% ============================================================================
+% Who it is to and what it asks. A national interest waiver sits inside the EB-2 category, so the
+% letter asks for two things: the classification, and the waiver of the job offer. USCIS also
+% wants two pages of the labor form with a waiver petition, Form ETA-9089, Appendix A and a signed
+% Final Determination. Take the filing address and the fee from uscis.gov on the day you file.
+
+\fillin{Date}
+
+U.S. Citizenship and Immigration Services \\
+\fillin{Filing address for Form I-140, from uscis.gov}
+
+\noindent\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{0.27\textwidth}Y@{}}
+Re: & Form I-140, Immigrant Petition for Alien Workers \\[2pt]
+Petitioner and beneficiary: & \fillin{Your name, as in your passport} \\[2pt]
+Classification: & Member of the professions holding an advanced degree, with a national interest waiver of the job offer, INA \S~203(b)(2), 8 U.S.C. \S~1153(b)(2), 8 C.F.R. \S~204.5(k) \\[2pt]
+Proposed endeavor: & \fillin{One line: what you will find out or make, and for whom} \\[2pt]
+Enclosed forms: & Form I-140; Form ETA-9089, Appendix A; Form ETA-9089, Final Determination, signed \\[2pt]
+\end{tabularx}\par\medskip
+
+% ============================================================================
+% The endeavor first. Everything after this is judged against the endeavor, so state it before
+% your record. “Research in machine learning” is a field. An endeavor says what you will do, and
+% what will exist when it is done.
+
+Dear Officer:
+
+I am \fillin{your name}, \fillin{job title} at \fillin{institution}. My endeavor is to \fillin{what you will find out or make}, so that \fillin{who} can \fillin{do what they cannot do today}. I ask USCIS to approve this petition and to waive the job offer in the national interest.
+
+Under Matter of Dhanasar, 26 I\&N Dec. 884, 889 (AAO 2016), a petitioner shows ``(1) that the foreign national's proposed endeavor has both substantial merit and national importance; (2) that the foreign national is well positioned to advance the proposed endeavor; and (3) that, on balance, it would be beneficial to the United States to waive the requirements of a job offer and thus of a labor certification.'' I take these in order, after the degree.
+
+% ============================================================================
+% The EB-2 category. The waiver is reached only after EB-2 itself is shown. A foreign degree needs
+% an evaluation that states its U.S. equivalent. With a bachelor's degree, five years of
+% progressive experience after it can count as a master's.
+
+\subsection*{I hold an advanced degree}
+
+I hold a \fillin{degree} in \fillin{field} from \fillin{university, country}, awarded in \fillin{year}. The ``official academic record showing that the alien has a United States advanced degree or a foreign equivalent degree'', 8 C.F.R. \S~204.5(k)(3)(i)(A), is Exhibit~1\fillin{, with an evaluation of the foreign degree}.
+
+% ============================================================================
+% First: merit and national importance. The Policy Manual: “Officers must also examine the
+% national importance of the specific endeavor proposed by considering its potential prospective
+% impact. Officers should focus on the nature of the proposed endeavor, rather than only the
+% geographic breadth of the endeavor.” The question is what your project changes beyond your
+% employer and its customers, not whether your field matters.
+
+\section*{1. The endeavor has substantial merit and national importance}
+
+The endeavor. In the next \fillin{three} years I will \fillin{step 1}, \fillin{step 2} and \fillin{step 3}. The work will be done at \fillin{where} with \fillin{people, equipment, funding}. My signed plan is Exhibit~2.
+
+Substantial merit. Today \fillin{the problem, with one figure and its source}. The endeavor would \fillin{what it solves}.
+
+National importance. Its effect reaches past my employer and its customers. \fillin{Who else will use the result, and how it gets to them}. \fillin{A federal agency or national body} names this problem as a priority: ``\fillin{its sentence, word for word}'' (\fillin{document, year, page}, Exhibit~3).
+
+% ============================================================================
+% Second: well positioned. Here your record counts, as proof that you can do what you propose. The
+% Policy Manual names “Documentation demonstrating a strong citation history of the person’s work
+% or excerpts of published articles showing positive discourse around, or adoption of, the
+% person’s work”, and adds that no kind of evidence is required or enough by itself. Tie each
+% paper to the endeavor. A paper on another subject says little here.
+
+\section*{2. I am well positioned to advance it}
+
+Dhanasar looks at ``the individual's education, skills, knowledge and record of success in related or similar efforts; a model or plan for future activities; any progress towards achieving the proposed endeavor; and the interest of potential customers, users, investors, or other relevant entities or individuals'', 26 I\&N Dec. at 890.
+
+Record of success. The endeavor builds on work I have already published. In \fillin{title, journal, year}, I showed that \fillin{what you found}, which is what makes \fillin{step 1 of the endeavor} possible. The paper has been cited \fillin{number} times in \fillin{database}.
+
+As of \fillin{date}, \fillin{database} lists \fillin{number} papers that cite my work. I am an author of \fillin{number} of them, and a co-author of mine is an author of \fillin{number}. The remaining \fillin{number} are independent: none of their authors is me or a co-author on my papers. They are listed with their authors, institutions and DOIs in Exhibit~4.
+
+I compared my record with that of \fillin{number} researchers in \fillin{your subfield} who have published about as many papers. My h-index of \fillin{number} ranks at the \fillin{number} percentile, and my \fillin{number} citations at the \fillin{number} percentile. The source, the date and the method are in Exhibit~5.
+
+\noindent\begin{tabularx}{\textwidth}{|Y|>{\raggedright\arraybackslash}p{0.20\textwidth}|>{\raggedright\arraybackslash}p{0.20\textwidth}|}
+\hline
+\textbf{Paper} & \textbf{Published in} & \textbf{Times cited} \\ \hline
+\fillin{title} & \fillin{journal, year} & \fillin{number} \\ \hline
+\fillin{title} & \fillin{journal, year} & \fillin{number} \\ \hline
+\fillin{title} & \fillin{journal, year} & \fillin{number} \\ \hline
+\fillin{title} & \fillin{journal, year} & \fillin{number} \\ \hline
+\end{tabularx}\par\medskip
+
+Use by others. \fillin{Group or company}, with whom I have never worked, used \fillin{the method or result} to \fillin{what for}. They write: ``\fillin{their sentence, word for word}'' (\fillin{authors, journal, year}, Exhibit~6, page \fillin{number}).
+
+Progress and support. \fillin{The project has begun: (what exists already). (Funder) supports it with (grant, amount, dates). (Institution or company) has written that it will (use, host or test it)} (Exhibit~7).
+
+% ============================================================================
+% What the experts say. Ask each writer about the endeavor too. In 16 of the 36 NIW decisions read
+% for letters, the letters were about past work when the question was the work ahead.
+
+\fillin{Name}, \fillin{title} at \fillin{institution}, who has never published with me, explains why the endeavor matters beyond my employer: ``\fillin{one specific sentence}''. \fillin{Second name, title, institution} describes what my work has already made possible: ``\fillin{one specific sentence}'' (Exhibit~8).
+
+% ============================================================================
+% Third: on balance. Labor certification tests whether a U.S. worker is available for one job with
+% one employer. Say why that test does not fit this endeavor. You need not show harm, or that
+% nobody else could do it.
+
+\section*{3. On balance, a waiver benefits the United States}
+
+It would be impractical to seek a labor certification for this work because \fillin{the endeavor is not one job with one employer: it runs across (institutions or projects)}. ``[E]ven assuming that other qualified U.S. workers are available, the United States would still benefit from the foreign national's contributions'', 26 I\&N Dec. at 891, because \fillin{what you bring that the endeavor needs now}. The interest is urgent because \fillin{what is lost by waiting}.
+
+% ============================================================================
+% Close and sign. The standard of proof is “more likely than not”. Sign by hand: a petition
+% without a valid signature is rejected.
+
+\section*{Conclusion}
+
+The evidence shows by a preponderance that I hold an advanced degree and that the endeavor meets the three parts of Dhanasar. I respectfully ask that the petition be approved and the job offer waived.
+
+Sincerely, \\
+ \\
+\fillin{Your signature, by hand}
+
+\fillin{Your name} \\
+\fillin{Address} \\
+\fillin{Email and phone}
+
+% ============================================================================
+% Number the exhibits in the order the letter first names them, and put a divider before each. The
+% officer should be able to go from any sentence to its page.
+% The citation report is the one made at frontierresearch.co/check/citations.
+
+\clearpage
+\section*{List of exhibits}
+
+% 1: Your university, and a credential evaluator.
+% 2: You: two to four pages with steps, dates and resources.
+% 3: The agency's own site. Print the page you quote.
+% 4: Exhibits B, C and H of the citation report.
+% 5: Exhibits G, I and M of the citation report.
+% 6: Exhibit L of the citation report quotes the sentences it can read. Print the page of each
+% paper you rely on.
+% 7: Each organization, on its letterhead.
+% 8: Each writer, on their letterhead, with a CV.
+\noindent\begin{tabularx}{\textwidth}{|p{0.12\textwidth}|Y|}
+\hline
+\textbf{Exhibit} & \textbf{Document} \\ \hline
+1 & Diploma and transcript, with an evaluation of any foreign degree \\ \hline
+2 & Signed plan for the endeavor \\ \hline
+3 & Documents of federal agencies or national bodies that name the problem \\ \hline
+4 & The independent citing papers, with authors, institutions and DOIs, and the citing papers set apart \\ \hline
+5 & The record compared with its field, with source, date and method \\ \hline
+6 & Pages of independent papers and other documents that use the work, with the passage marked \\ \hline
+7 & Grants, contracts and letters from those who will fund, host or use the work \\ \hline
+8 & Letters from experts in the field, with their CVs \\ \hline
+\end{tabularx}
+
+\end{document}

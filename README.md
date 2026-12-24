@@ -1,0 +1,47 @@
+# EB-1A, NIW and RFE response letter templates (LaTeX and Word)
+
+Three blank letters for researchers who file for themselves, each part with the reason it is there: the regulation, the passage of *Matter of Dhanasar*, or what USCIS's appeals office held in 2026.
+
+| Letter | LaTeX | Word | PDF |
+| --- | --- | --- | --- |
+| EB-1A petition letter | [eb1a-petition-letter.tex](eb1a-petition-letter.tex) | [.docx](eb1a-petition-letter.docx) | [.pdf](eb1a-petition-letter.pdf) |
+| EB-2 NIW petition letter | [niw-petition-letter.tex](niw-petition-letter.tex) | [.docx](niw-petition-letter.docx) | [.pdf](niw-petition-letter.pdf) |
+| Answer to a request for evidence (RFE) | [rfe-response-letter.tex](rfe-response-letter.tex) | [.docx](rfe-response-letter.docx) | [.pdf](rfe-response-letter.pdf) |
+
+<img src="preview/eb1a-1.png" alt="First page of the EB-1A petition letter template" width="420">
+
+## How to use them
+
+1. Red brackets are yours to fill in. In LaTeX each one is `\fillin{...}`; in Word it is highlighted.
+2. The reasons are comment lines in the `.tex` files and margin comments in the `.docx` files. Delete them before you file.
+3. Put every part in your own words. In a decision of July 6, 2026 the appeals office gave recommendation letters less weight because their language and structure were alike.
+4. Number the exhibits in the order the letter first names them.
+
+The `.tex` files compile with pdfLaTeX, XeLaTeX and LuaLaTeX. In Overleaf, choose New Project, then Upload Project.
+
+**To get a letter with your own papers in it**, enter your name or ORCID iD at [frontierresearch.co/eb1a-niw-citations/petition-template](https://frontierresearch.co/eb1a-niw-citations/petition-template). It fills in your most cited papers, how many of the papers citing them come from neither you nor a co-author, your citations by year, and where you stand in your field, from OpenAlex. The RFE answer takes the count of the day you filed. Free, no account.
+
+## What each part rests on
+
+- **The ten criteria.** In 98 EB-1A appeals of 2026 by researchers and clinicians, scholarly articles stood in 75 of the 80 cases that settled the point, judging in 70 of 82, and original contributions in 9 of 67. So the letter spends most of its space on original contributions. [All ten, counted](https://frontierresearch.co/eb1a-niw-citations/criteria).
+- **The final step.** 114 EB-1A appeals of 2026 were dismissed although three or more criteria stood, and 112 of them were lost at the final merits step. [How it was decided](https://frontierresearch.co/eb1a-niw-citations/final-merits).
+- **NIW.** The letter follows the three prongs of *Matter of Dhanasar*, 26 I&N Dec. 884 (AAO 2016). USCIS also wants Form ETA-9089, Appendix A, and a signed Final Determination with the petition ([USCIS](https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2)).
+- **RFE.** A petition is weighed as it stood on the day it was filed (8 CFR 103.2(b)(1)). At least 75 decisions of 2026 turned down evidence that came later, 11 of them over citations. [What to answer](https://frontierresearch.co/eb1a-niw-citations/request-for-evidence).
+
+The regulation is quoted from [8 CFR 204.5](https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-204/subpart-A/section-204.5) and [8 CFR 103.2](https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-103/subpart-A/section-103.2) as of December 22, 2026. The counts come from the 997 decisions of 2026 on the [Administrative Appeals Office's list](https://www.uscis.gov/administrative-appeals/aao-decisions/aao-non-precedent-decisions). That office hears appeals of denied petitions, so the figures show why petitions failed, not how often they succeed.
+
+## Also useful
+
+- [Petitions that were approved and published by their authors](https://frontierresearch.co/eb1a-niw-citations/petition-examples)
+- [Who could write your recommendation letters](https://frontierresearch.co/eb1a-niw-citations/recommendation-letters), with an outline to send them
+- [USCIS's Policy Manual on citations, word for word](https://frontierresearch.co/eb1a-niw-citations/policy-manual)
+
+## Licence and limits
+
+Use the letters in your own petition freely, with no credit. If you republish the templates themselves, credit Frontier under [CC BY 4.0](LICENSE).
+
+This is general information, not legal advice. Fees and filing addresses change: take both from uscis.gov on the day you file.
+
+Made by [Frontier](https://frontierresearch.co). Found a mistake? Open an issue.
+
+中文版（说明为中文，信为英文）：[EB-1A、NIW 申请信和补件答复信模板](https://frontierresearch.co/eb1a-niw-citations/petition-template/zh)
