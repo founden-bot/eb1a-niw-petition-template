@@ -1,0 +1,274 @@
+% EB-1B support letter, a template from
+% frontierresearch.co/eb1a-niw-citations/petition-template/eb1b. The marked brackets are yours to
+% fill in. Put each part in your own words: a letter that reads like someone else's loses weight.
+% General information, not legal advice.
+%
+% Compiles with pdfLaTeX, XeLaTeX or LuaLaTeX (Overleaf's default is fine).
+% If a title holds a character pdfLaTeX does not know, choose XeLaTeX.
+\documentclass[12pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{mathptmx}
+  \usepackage{textcomp}
+\else
+  \usepackage{fontspec}
+  \defaultfontfeatures{Ligatures=TeX}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\fi
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{fancyhdr}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.25}
+\setcounter{secnumdepth}{0}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\footnotesize Form I-140 petition letter, page \thepage}
+
+% Every \\fillin{...} is yours to complete, and prints in red until you replace it.
+\newcommand{\fillin}[1]{\leavevmode{\color{red!75!black}[#1]}}
+
+\begin{document}
+
+% ============================================================================
+% Who it is to and what it asks. Only an employer can file an EB-1B, so this letter is the
+% university's or the company's, signed by someone who may sign for it. Name one academic field
+% and keep to it: the regulation means “a body of specialized knowledge offered for study” at a
+% U.S. university. Take the filing address and the fee from uscis.gov on the day you file.
+
+\fillin{Letterhead of the university or company} \\
+\fillin{Date}
+
+U.S. Citizenship and Immigration Services \\
+\fillin{Filing address for Form I-140, from uscis.gov}
+
+\noindent\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{0.27\textwidth}Y@{}}
+Re: & Form I-140, Immigrant Petition for Alien Workers \\[2pt]
+Petitioner: & \fillin{University or company} \\[2pt]
+Beneficiary: & \fillin{Name, as in the passport} \\[2pt]
+Classification: & Outstanding professor or researcher, INA \S~203(b)(1)(B), 8 U.S.C. \S~1153(b)(1)(B), 8 C.F.R. \S~204.5(i) \\[2pt]
+Academic field: & \fillin{The academic field} \\[2pt]
+Position: & \fillin{Title}, \fillin{tenured, tenure-track or permanent research position} \\[2pt]
+\end{tabularx}\par\medskip
+
+% ============================================================================
+% The offer. Check this first. 8 of 47 EB-1B appeals turned on the offer, the years of experience
+% or the ability to pay, before the citations. One offer was for two years, off the tenure track.
+% Another letter was dated after the petition was filed. The offer has to be its own letter, from
+% the employer to the researcher, dated before you file.
+
+Dear Officer:
+
+\fillin{University or company} petitions for \fillin{the researcher's name}, \fillin{job title}, as an outstanding \fillin{professor or researcher} in \fillin{the academic field}. \fillin{One sentence on the university or company and its research.} Part 1 describes the position, Part 2 the beneficiary's experience, Part 3 the evidence of international recognition, and Part 4 why the record as a whole shows an outstanding \fillin{professor or researcher}.
+
+\section*{Part 1. The position}
+
+We have offered the beneficiary \fillin{a tenured teaching position, a tenure-track teaching position or a permanent research position} as \fillin{title} in \fillin{department}. Our letter to the beneficiary of \fillin{date, before the filing date} is Exhibit~1. \fillin{For a research position: the position has no end date. It is funded by (grant or budget), renewed (number) times since (year), and we intend to continue it. The beneficiary can expect the employment to continue unless there is good cause for termination.}
+
+The salary is \fillin{amount} a year. \fillin{An annual report, a federal tax return, audited financial statements or, for an employer of 100 or more, a statement from a financial officer} shows that we are able to pay it (Exhibit~2). \fillin{For a company: the (department or institute) employs (number, at least three) people full time in research, and its accomplishments in the field are documented in Exhibit~3.}
+
+% ============================================================================
+% Three years of experience. Work done toward a degree counts only once the degree is held, and
+% only if the person had full responsibility for the class taught, or the research “has been
+% recognized within the academic field as outstanding”. It is simplest to show three years after
+% the doctorate. No doctorate is required: in February 2026 the appeals office sent a case back
+% because USCIS had asked for an advanced degree.
+
+\section*{Part 2. At least three years of experience}
+
+The regulation asks for ``at least three years of experience in teaching and/or research in the academic field'', 8 C.F.R. \S~204.5(i)(3)(iii). The beneficiary has worked in it as follows:
+
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{0.20\textwidth}|Y|>{\raggedright\arraybackslash}p{0.20\textwidth}|}
+\hline
+\textbf{Employer} & \textbf{Position and duties} & \textbf{Years} \\ \hline
+\fillin{name} & \fillin{title, and what the beneficiary did} & \fillin{from, to} \\ \hline
+\fillin{name} & \fillin{title, and what the beneficiary did} & \fillin{from, to} \\ \hline
+\fillin{name} & \fillin{title, and what the beneficiary did} & \fillin{from, to} \\ \hline
+\end{tabularx}\par\medskip
+
+The letters in Exhibit~4 are from these employers. Each gives the writer's name, address and title and describes the duties.
+
+% ============================================================================
+% Judging the work of others. Evidence of two of six kinds is needed, and most researchers can
+% show three. For this one the Policy Manual asks for finished reviews: “The petitioner must show
+% that the beneficiary has not only been invited to judge the work of others, but also that the
+% beneficiary actually participated in the judging of the work of others in the same or allied
+% academic field.”
+
+\section*{Part 3. Evidence of international recognition}
+
+The regulation asks for evidence of at least two of six kinds, 8 C.F.R. \S~204.5(i)(3)(i). We submit evidence of \fillin{three}: judging the work of others (D), original research contributions (E) and scholarly articles (F)\fillin{, and a further kind}.
+
+\subsection*{Judging the work of others, 8 C.F.R. \S~204.5(i)(3)(i)(D)}
+
+The regulation asks for ``participation, either individually or on a panel, as the judge of the work of others in the same or an allied academic field''. The beneficiary completed the reviews below. Each is confirmed in Exhibit~5.
+
+\noindent\begin{tabularx}{\textwidth}{|Y|>{\raggedright\arraybackslash}p{0.20\textwidth}|>{\raggedright\arraybackslash}p{0.20\textwidth}|}
+\hline
+\textbf{Journal, conference or panel} & \textbf{Reviews completed} & \textbf{Years} \\ \hline
+\fillin{name} & \fillin{number} & \fillin{years} \\ \hline
+\fillin{name} & \fillin{number} & \fillin{years} \\ \hline
+\fillin{name} & \fillin{number} & \fillin{years} \\ \hline
+\fillin{name} & \fillin{number} & \fillin{years} \\ \hline
+\end{tabularx}\par\medskip
+
+% ============================================================================
+% Research contributions. Easier than in an EB-1A: the manual does not ask for major significance.
+% But “the contribution must be to the academic field, rather than an individual laboratory or
+% institution”. So show what people elsewhere did with the work. In 21 of the 33 petitions refused
+% over recognition, the citing papers did not single the work out or the count did not say why it
+% was cited. Of one paper the office wrote that the citing article “does not differentiate the
+% Beneficiary's paper from the 634 other papers referenced in the article”.
+
+\subsection*{Original research contributions, 8 C.F.R. \S~204.5(i)(3)(i)(E)}
+
+The regulation asks for ``original scientific or scholarly research contributions to the academic field''. We rely on \fillin{two} contributions.
+
+\subsection*{Contribution 1: \fillin{the finding, in one line a non-specialist can follow}}
+
+Before this work, \fillin{what the field could not do or did not know}. In \fillin{title, journal, year}, the beneficiary showed that \fillin{what was found} by \fillin{how}. The beneficiary's own part was \fillin{what this researcher did}, as \fillin{a co-author, title} confirms (Exhibit~6).
+
+The paper has been cited \fillin{number} times in \fillin{database}. Of the papers that cite it, \fillin{number} have no author who is the beneficiary or a co-author of the beneficiary (Exhibit~7).
+
+Others in the field have built on it. \fillin{First group or company}, with whom the beneficiary has never worked, used it to \fillin{what for}. They write: ``\fillin{their sentence, word for word}'' (\fillin{authors, journal, year}, Exhibit~8, page \fillin{number}). \fillin{Second group or company} used it to \fillin{what for} (Exhibit~8, page \fillin{number}). \fillin{A guideline, standard, product or review} adopted it in \fillin{year} (Exhibit~8, page \fillin{number}).
+
+\fillin{Name}, \fillin{title} at \fillin{institution}, who has never published with the beneficiary, explains what this changed in the field: ``\fillin{one specific sentence from the letter}'' (Exhibit~6).
+
+\subsection*{Contribution 2: \fillin{the finding, in one line a non-specialist can follow}}
+
+Before this work, \fillin{what the field could not do or did not know}. In \fillin{title, journal, year}, the beneficiary showed that \fillin{what was found} by \fillin{how}. The beneficiary's own part was \fillin{what this researcher did}, as \fillin{a co-author, title} confirms (Exhibit~6).
+
+The paper has been cited \fillin{number} times in \fillin{database}. Of the papers that cite it, \fillin{number} have no author who is the beneficiary or a co-author of the beneficiary (Exhibit~7).
+
+Others in the field have built on it. \fillin{First group or company}, with whom the beneficiary has never worked, used it to \fillin{what for}. They write: ``\fillin{their sentence, word for word}'' (\fillin{authors, journal, year}, Exhibit~8, page \fillin{number}). \fillin{Second group or company} used it to \fillin{what for} (Exhibit~8, page \fillin{number}). \fillin{A guideline, standard, product or review} adopted it in \fillin{year} (Exhibit~8, page \fillin{number}).
+
+\fillin{Name}, \fillin{title} at \fillin{institution}, who has never published with the beneficiary, explains what this changed in the field: ``\fillin{one specific sentence from the letter}'' (Exhibit~6).
+
+% ============================================================================
+% Who cites the work. In 17 of the 33 refusals the office pointed out that the researcher's own
+% citations, or those of co-authors, had not been set apart. Its words in one of them: “While
+% self-citation is a normal, expected practice, it does not demonstrate the response of
+% independent researchers”. Name the database and the day, and set them apart yourself.
+
+\subsection*{Who cites the work}
+
+As of \fillin{date}, \fillin{database} lists \fillin{number} papers that cite the beneficiary's work. The beneficiary is an author of \fillin{number} of them, and one of the beneficiary's co-authors is an author of \fillin{number}. The remaining \fillin{number} are independent: none of their authors is the beneficiary or a co-author on the beneficiary's papers. They are listed with their authors, institutions and DOIs in Exhibit~7.
+
+% ============================================================================
+% Scholarly articles. Publishing in journals read in more than one country meets this kind of
+% evidence by itself. Keep it short: what the papers achieved belongs in Part 4.
+
+\subsection*{Scholarly articles, 8 C.F.R. \S~204.5(i)(3)(i)(F)}
+
+The regulation asks for ``authorship of scholarly books or articles (in scholarly journals with international circulation) in the academic field''. The beneficiary is an author of \fillin{number} published papers. The most cited are below, and the full list is in Exhibit~9.
+
+\noindent\begin{tabularx}{\textwidth}{|Y|>{\raggedright\arraybackslash}p{0.20\textwidth}|>{\raggedright\arraybackslash}p{0.20\textwidth}|}
+\hline
+\textbf{Paper} & \textbf{Published in} & \textbf{Times cited} \\ \hline
+\fillin{title} & \fillin{journal, year} & \fillin{number} \\ \hline
+\fillin{title} & \fillin{journal, year} & \fillin{number} \\ \hline
+\fillin{title} & \fillin{journal, year} & \fillin{number} \\ \hline
+\fillin{title} & \fillin{journal, year} & \fillin{number} \\ \hline
+\end{tabularx}\par\medskip
+
+% ============================================================================
+% The record as a whole. Most EB-1B refusals happen here. In 28 of 33 the citations were not
+% compared with the field, or the comparison was not accepted. One compared the researcher with a
+% few chosen peers, another with a wider discipline. In September 2026 a third had to show
+% recognition in the field “rather than just among recent Ph.D. graduates”. Compare with the whole
+% subfield, and name the source.
+
+\section*{Part 4. The record as a whole}
+
+Two kinds of evidence open the case. The petition must also show that the beneficiary ``is recognized internationally as outstanding in the academic field specified in the petition'', 8 C.F.R. \S~204.5(i)(3)(i). The record shows it.
+
+\subsection*{Compared with the field}
+
+We compared the beneficiary's record with that of \fillin{number} researchers in \fillin{the subfield} who have published about as many papers. The beneficiary's h-index of \fillin{number} ranks at the \fillin{number} percentile, and the beneficiary's \fillin{number} citations at the \fillin{number} percentile. The source, the date and the method are in Exhibit~10.
+
+\subsection*{Cited year after year}
+
+The work has been cited year after year, as \fillin{database} records it:
+
+\noindent\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{0.30\textwidth}|Y|}
+\hline
+\textbf{Year} & \textbf{Times the work was cited} \\ \hline
+\fillin{year} & \fillin{number} \\ \hline
+\fillin{year} & \fillin{number} \\ \hline
+\fillin{year} & \fillin{number} \\ \hline
+\fillin{year} & \fillin{number} \\ \hline
+\fillin{year} & \fillin{number} \\ \hline
+\end{tabularx}\par\medskip
+
+\subsection*{Recognized in more than one country}
+
+\fillin{Independent researchers in (countries) use the work, as Part 3 shows. The beneficiary was invited to speak at (meeting, country, year). The beneficiary is a named investigator on (peer-reviewed grant, funder, year). (Body) adopted the work in (guideline, standard or product)} (Exhibit~8, Exhibit~6).
+
+% ============================================================================
+% What the experts say. Ask people outside your institution, in more than one country, who have
+% never published with the researcher. The Policy Manual: “Submitted letters should specifically
+% describe the beneficiary’s contribution and its significance to the field and should also set
+% forth the basis of the writer’s knowledge and expertise.”
+
+\fillin{Name}, \fillin{title} at \fillin{institution, country}, who has never published with the beneficiary, explains where this work stands in the field: ``\fillin{one specific sentence}''. \fillin{Second name, title, institution, country} describes what others could do because of it: ``\fillin{one specific sentence}'' (Exhibit~6).
+
+% ============================================================================
+% Close and sign. The standard of proof is “more likely than not”. The person who signs must be
+% allowed to sign for the employer. A petition without a valid signature is rejected.
+
+\section*{Conclusion}
+
+The evidence shows by a preponderance, the standard in Matter of Chawathe, 25 I\&N Dec. 369 (AAO 2010), that the beneficiary is recognized internationally as outstanding in the academic field and that we offer a qualifying position. We respectfully ask that the petition be approved.
+
+Sincerely, \\
+ \\
+\fillin{Signature, by hand}
+
+\fillin{Name and title of the person who signs for the employer} \\
+\fillin{University or company, address} \\
+\fillin{Email and phone}
+
+% ============================================================================
+% Number the exhibits in the order the letter first names them, and put a divider before each. The
+% officer should be able to go from any sentence to its page.
+% The citation report is the one made at frontierresearch.co/check/citations.
+
+\clearpage
+\section*{List of exhibits}
+
+% 1: The department or human resources. It states the position and that it is tenured,
+% tenure-track or permanent.
+% 2: Annual report, federal tax return or audited financial statements. An employer of 100 or more
+% can ask its financial officer for a statement.
+% 3: Only a company needs this one.
+% 4: Each employer, with the writer's name, address and title.
+% 5: The researcher's reviewer account at each journal, or an email from its editor.
+% 6: Each writer, on their letterhead, with a CV.
+% 7: Exhibits B, C and H of the citation report.
+% 8: Exhibit L of the citation report quotes the sentences it can read. Print the page of each
+% paper you rely on.
+% 9: The researcher's own copies.
+% 10: Exhibits G, I and M of the citation report.
+\noindent\begin{tabularx}{\textwidth}{|p{0.12\textwidth}|Y|}
+\hline
+\textbf{Exhibit} & \textbf{Document} \\ \hline
+1 & Offer letter from the employer to the beneficiary, dated before the filing \\ \hline
+2 & Evidence of the ability to pay the salary \\ \hline
+3 & The department's full-time researchers and documented accomplishments \\ \hline
+4 & Letters from current and former employers about the work done \\ \hline
+5 & Confirmations of completed peer reviews and editorial or panel work \\ \hline
+6 & Letters from experts in the field, with their CVs \\ \hline
+7 & The independent citing papers, with authors, institutions and DOIs, and the citing papers set apart \\ \hline
+8 & Pages of independent papers and other documents that use the work, with the passage marked \\ \hline
+9 & First pages of the papers named in this letter, the full list of publications, and curriculum vitae \\ \hline
+10 & The record compared with its field, with source, date and method \\ \hline
+\end{tabularx}
+
+\end{document}

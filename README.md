@@ -1,11 +1,12 @@
-# EB-1A, NIW and RFE response letter templates (LaTeX and Word)
+# EB-1A, NIW, EB-1B and RFE response letter templates (LaTeX and Word)
 
-Three blank letters for researchers who file for themselves, each part with the reason it is there: the regulation, the passage of *Matter of Dhanasar*, or what USCIS's appeals office held in 2026.
+Four blank letters: three for researchers who file for themselves, and the one a university or company sends with an EB-1B petition. Each part comes with the reason it is there: the regulation, the passage of *Matter of Dhanasar*, or what USCIS's appeals office held in 2026.
 
 | Letter | LaTeX | Word | PDF |
 | --- | --- | --- | --- |
 | EB-1A petition letter | [eb1a-petition-letter.tex](eb1a-petition-letter.tex) | [.docx](eb1a-petition-letter.docx) | [.pdf](eb1a-petition-letter.pdf) |
 | EB-2 NIW petition letter | [niw-petition-letter.tex](niw-petition-letter.tex) | [.docx](niw-petition-letter.docx) | [.pdf](niw-petition-letter.pdf) |
+| EB-1B support letter (the employer's) | [eb1b-support-letter.tex](eb1b-support-letter.tex) | [.docx](eb1b-support-letter.docx) | [.pdf](eb1b-support-letter.pdf) |
 | Answer to a request for evidence (RFE) | [rfe-response-letter.tex](rfe-response-letter.tex) | [.docx](rfe-response-letter.docx) | [.pdf](rfe-response-letter.pdf) |
 
 <img src="preview/eb1a-1.png" alt="First page of the EB-1A petition letter template" width="420">
@@ -15,7 +16,7 @@ Three blank letters for researchers who file for themselves, each part with the 
 1. Red brackets are yours to fill in. In LaTeX each one is `\fillin{...}`; in Word it is highlighted.
 2. The reasons are comment lines in the `.tex` files and margin comments in the `.docx` files. Delete them before you file.
 3. Put every part in your own words. In a decision of July 6, 2026 the appeals office gave recommendation letters less weight because their language and structure were alike.
-4. Number the exhibits in the order the letter first names them.
+4. Number the exhibits in the order the letter first names them. The LaTeX package [exhibits](https://github.com/founden-bot/exhibits) does it for you, with the list and the divider pages.
 
 The `.tex` files compile with pdfLaTeX, XeLaTeX and LuaLaTeX. In Overleaf, choose New Project, then Upload Project.
 
@@ -26,6 +27,7 @@ The `.tex` files compile with pdfLaTeX, XeLaTeX and LuaLaTeX. In Overleaf, choos
 - **The ten criteria.** In 98 EB-1A appeals of 2026 by researchers and clinicians, scholarly articles stood in 75 of the 80 cases that settled the point, judging in 70 of 82, and original contributions in 9 of 67. So the letter spends most of its space on original contributions. [All ten, counted](https://frontierresearch.co/eb1a-niw-citations/criteria).
 - **The final step.** 114 EB-1A appeals of 2026 were dismissed although three or more criteria stood, and 112 of them were lost at the final merits step. [How it was decided](https://frontierresearch.co/eb1a-niw-citations/final-merits).
 - **NIW.** The letter follows the three prongs of *Matter of Dhanasar*, 26 I&N Dec. 884 (AAO 2016). USCIS also wants Form ETA-9089, Appendix A, and a signed Final Determination with the petition ([USCIS](https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2)).
+- **EB-1B.** The employer files, so its offer comes first: 8 of the 47 EB-1B appeals decided since August 2020 turned on the offer, the years of experience or the ability to pay. In 28 the citations had not been compared with the field, or the comparison was not accepted. [What the 47 decided](https://frontierresearch.co/eb1a-niw-citations/eb1b).
 - **RFE.** A petition is weighed as it stood on the day it was filed (8 CFR 103.2(b)(1)). At least 75 decisions of 2026 turned down evidence that came later, 11 of them over citations. [What to answer](https://frontierresearch.co/eb1a-niw-citations/request-for-evidence).
 
 The regulation is quoted from [8 CFR 204.5](https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-204/subpart-A/section-204.5) and [8 CFR 103.2](https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-103/subpart-A/section-103.2) as of December 22, 2026. The counts come from the 997 decisions of 2026 on the [Administrative Appeals Office's list](https://www.uscis.gov/administrative-appeals/aao-decisions/aao-non-precedent-decisions). That office hears appeals of denied petitions, so the figures show why petitions failed, not how often they succeed.
