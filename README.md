@@ -1,6 +1,6 @@
 # EB-1A, NIW, EB-1B and RFE response letter templates (LaTeX and Word)
 
-Four blank letters: three for researchers who file for themselves, and the one a university or company sends with an EB-1B petition. Each part comes with the reason it is there: the regulation, the passage of *Matter of Dhanasar*, or what USCIS's appeals office held in 2026.
+Four blank letters: three for researchers who file for themselves, and the one a university or company sends with an EB-1B petition. Each part comes with the reason it is there: the regulation, the passage of *Matter of Dhanasar*, or what USCIS's appeals office decided.
 
 | Letter | LaTeX | Word | PDF |
 | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ The `.tex` files compile with pdfLaTeX, XeLaTeX and LuaLaTeX. In Overleaf, choos
 - **EB-1B.** The employer files, so its offer comes first: 8 of the 47 EB-1B appeals decided since August 2020 turned on the offer, the years of experience or the ability to pay. In 28 the citations had not been compared with the field, or the comparison was not accepted. [What the 47 decided](https://frontierresearch.co/eb1a-niw-citations/eb1b).
 - **RFE.** A petition is weighed as it stood on the day it was filed (8 CFR 103.2(b)(1)). At least 75 decisions of 2026 turned down evidence that came later, 11 of them over citations. [What to answer](https://frontierresearch.co/eb1a-niw-citations/request-for-evidence).
 
-The regulation is quoted from [8 CFR 204.5](https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-204/subpart-A/section-204.5) and [8 CFR 103.2](https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-103/subpart-A/section-103.2) as of December 22, 2026. The counts come from the 997 decisions of 2026 on the [Administrative Appeals Office's list](https://www.uscis.gov/administrative-appeals/aao-decisions/aao-non-precedent-decisions). That office hears appeals of denied petitions, so the figures show why petitions failed, not how often they succeed.
+The regulation is quoted from [8 CFR 204.5](https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-204/subpart-A/section-204.5) and [8 CFR 103.2](https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-103/subpart-A/section-103.2) as of December 22, 2026. The counts come from the 997 decisions of 2026, and for EB-1B from the 47 since August 2020, on the [Administrative Appeals Office's list](https://www.uscis.gov/administrative-appeals/aao-decisions/aao-non-precedent-decisions). That office hears appeals of denied petitions, so the figures show why petitions failed, not how often they succeed.
 
 ## Also useful
 
