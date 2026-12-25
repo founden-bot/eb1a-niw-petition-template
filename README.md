@@ -26,7 +26,7 @@ The `.tex` files compile with pdfLaTeX, XeLaTeX and LuaLaTeX. In Overleaf, choos
 
 - **The ten criteria.** In 98 EB-1A appeals of 2026 by researchers and clinicians, scholarly articles stood in 75 of the 80 cases that settled the point, judging in 70 of 82, and original contributions in 9 of 67. So the letter spends most of its space on original contributions. [All ten, counted](https://frontierresearch.co/eb1a-niw-citations/criteria).
 - **The final step.** 114 EB-1A appeals of 2026 were dismissed although three or more criteria stood, and 112 of them were lost at the final merits step. [How it was decided](https://frontierresearch.co/eb1a-niw-citations/final-merits).
-- **NIW.** The letter follows the three prongs of *Matter of Dhanasar*, 26 I&N Dec. 884 (AAO 2016). USCIS also wants Form ETA-9089, Appendix A, and a signed Final Determination with the petition ([USCIS](https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2)).
+- **NIW.** The letter follows the three prongs of *Matter of Dhanasar*, 26 I&N Dec. 884 (AAO 2016). Its endeavor part is built on the 50 endeavors the appeals office accepted among 439 NIW appeals of 2026: [read all 50](niw-endeavors-2026.md), or see [why 302 others were refused](https://frontierresearch.co/eb1a-niw-citations/proposed-endeavor). USCIS also wants Form ETA-9089, Appendix A, and a signed Final Determination with the petition ([USCIS](https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2)).
 - **EB-1B.** The employer files, so its offer comes first: 8 of the 47 EB-1B appeals decided since August 2020 turned on the offer, the years of experience or the ability to pay. In 28 the citations had not been compared with the field, or the comparison was not accepted. [What the 47 decided](https://frontierresearch.co/eb1a-niw-citations/eb1b).
 - **RFE.** A petition is weighed as it stood on the day it was filed (8 CFR 103.2(b)(1)). At least 75 decisions of 2026 turned down evidence that came later, 11 of them over citations. [What to answer](https://frontierresearch.co/eb1a-niw-citations/request-for-evidence).
 
@@ -34,6 +34,7 @@ The regulation is quoted from [8 CFR 204.5](https://www.ecfr.gov/current/title-8
 
 ## Also useful
 
+- [50 NIW proposed endeavors that were accepted in 2026](niw-endeavors-2026.md), in the petitioners' own words ([CSV](niw-endeavors-2026.csv))
 - [Petitions that were approved and published by their authors](https://frontierresearch.co/eb1a-niw-citations/petition-examples)
 - [Who could write your recommendation letters](https://frontierresearch.co/eb1a-niw-citations/recommendation-letters), with an outline to send them
 - [USCIS's Policy Manual on citations, word for word](https://frontierresearch.co/eb1a-niw-citations/policy-manual)
