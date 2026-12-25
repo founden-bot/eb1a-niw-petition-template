@@ -14,7 +14,7 @@ These are appeals of petitions USCIS had already denied, and approvals are not p
 ## What was missing in the other 19
 
 - **Whose grant it was**, in 12 of the 19. A paper that thanks a funder does not show who won the money.
-- **Who cites the work, and what for.** Postdocs with 803 and 1,363 citations had not shown how many were their own or their co-authors'.
+- **Who cites the work, and what for.** Postdocs with 803 and 1,363 citations had not shown how many were self-citations.
 - **What happens when the appointment ends.** The office reads the dates of a postdoc contract.
 - **Papers on the work proposed**, not only on older subjects.
 - **A degree not yet held**, and plans that changed after filing.
