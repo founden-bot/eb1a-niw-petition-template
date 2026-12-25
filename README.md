@@ -35,6 +35,7 @@ The regulation is quoted from [8 CFR 204.5](https://www.ecfr.gov/current/title-8
 ## Also useful
 
 - [50 NIW proposed endeavors that were accepted in 2026](niw-endeavors-2026.md), in the petitioners' own words ([CSV](niw-endeavors-2026.csv))
+- [What 60 engineers proposed, and why it was refused](niw-engineers-refused-2026.md) ([CSV](niw-engineers-refused-2026.csv)): read it before you make a job your endeavor
 - [Petitions that were approved and published by their authors](https://frontierresearch.co/eb1a-niw-citations/petition-examples)
 - [Who could write your recommendation letters](https://frontierresearch.co/eb1a-niw-citations/recommendation-letters), with an outline to send them
 - [USCIS's Policy Manual on citations, word for word](https://frontierresearch.co/eb1a-niw-citations/policy-manual)
