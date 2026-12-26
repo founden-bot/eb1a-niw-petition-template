@@ -15,7 +15,7 @@ curl -O https://raw.githubusercontent.com/founden-bot/eb1a-niw-petition-template
 python independent_citations.py 0000-0001-6187-6610 --csv citing.csv
 ```
 
-Give an ORCID iD or an [OpenAlex](https://openalex.org) author id. The example is Jason Priem, a co-founder of OpenAlex, counted on 26 December 2026:
+Give an ORCID iD or an [OpenAlex](https://openalex.org) author id. The example is Jason Priem, who co-founded OurResearch, the non-profit behind OpenAlex, counted on 26 December 2026:
 
 ```
 Jason R Priem: 47 papers, cited by 6421 different papers
