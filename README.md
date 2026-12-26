@@ -35,6 +35,7 @@ The regulation is quoted from [8 CFR 204.5](https://www.ecfr.gov/current/title-8
 
 ## Also useful
 
+- [Count your independent citations](independent-citations), without your own and your co-authors': a Python script and a Colab notebook on open data
 - [50 NIW proposed endeavors that were accepted in 2026](niw-endeavors-2026.md), in the petitioners' own words ([CSV](niw-endeavors-2026.csv))
 - [What 60 engineers proposed, and why it was refused](niw-engineers-refused-2026.md) ([CSV](niw-engineers-refused-2026.csv)): read it before you make a job your endeavor
 - [What the office told 60 postdocs and PhD students](postdocs-phd-students-2026.md) ([CSV](postdocs-phd-students-2026.csv)): what the four who were found well placed had shown
