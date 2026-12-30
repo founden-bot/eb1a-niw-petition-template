@@ -16,7 +16,7 @@ Four blank letters: three for researchers who file for themselves, and the one a
 1. Red brackets are yours to fill in. In LaTeX each one is `\fillin{...}`; in Word it is highlighted.
 2. The reasons are comment lines in the `.tex` files and margin comments in the `.docx` files. Delete them before you file.
 3. Put every part in your own words. In a decision of July 6, 2026 the appeals office gave recommendation letters less weight because their language and structure were alike.
-4. Number the exhibits in the order the letter first names them. The LaTeX package [exhibits](https://github.com/founden-bot/exhibits) does it for you, with the list and the divider pages.
+4. Number the exhibits in the order the letter first names them. The LaTeX package [exhibits](https://ctan.org/pkg/exhibits) (also on [GitHub](https://github.com/founden-bot/exhibits)) does it for you, with the list and the divider pages.
 
 The `.tex` files compile with pdfLaTeX, XeLaTeX and LuaLaTeX. In Overleaf, choose New Project, then Upload Project.
 
